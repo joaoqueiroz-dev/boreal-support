@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement or new capability for Boreal
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What workflow are you trying to solve inside your JetBrains IDE with Coolify?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How would you like Boreal to support this?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Mention the Coolify version or JetBrains IDE if relevant.
