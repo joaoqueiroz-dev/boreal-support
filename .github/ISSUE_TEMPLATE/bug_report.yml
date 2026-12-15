@@ -1,0 +1,60 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in the Boreal JetBrains plugin
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue with **Boreal**!
+        Please remember to **remove any Coolify API tokens, passwords, or private URLs** before attaching screenshots or logs.
+  - type: input
+    id: ide
+    attributes:
+      label: JetBrains IDE & Version
+      placeholder: e.g., IntelliJ IDEA 2024.3.5 / WebStorm 2024.3
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Boreal Plugin Version
+      placeholder: e.g., 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: coolify_version
+    attributes:
+      label: Coolify Server Version
+      placeholder: e.g., v4.0.0-beta.420
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open the Boreal tool window
+        2. Click on ...
+        3. Observe error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Stack Trace or Screenshots (redacted)
+      description: Redact any API tokens, passwords, or sensitive domains before posting.
