@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boreal — JetBrains IDE Plugin for Coolify</title>
+  <style>:root {
+  color-scheme: dark;
+  --bg: #0b1120;
+  --surface: #0f172a;
+  --surface-alt: #1e293b;
+  --border: #334155;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #22d3ee;
+  --accent-green: #34d399;
+  --accent-indigo: #818cf8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top right, rgba(34, 211, 238, 0.08), transparent 40%),
+              radial-gradient(circle at top left, rgba(129, 140, 248, 0.08), transparent 40%),
+              var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); font-weight: 700; font-size: 1.25rem; }
+.brand:hover { text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.95rem; }
+nav a { color: var(--muted); font-weight: 500; }
+nav a.active, nav a:hover { color: var(--text); }
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.25rem; margin: 28px 0 10px; color: #f8fafc; }
+.subtitle { color: var(--muted); font-size: 1.05rem; margin-top: 0; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin-top: 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+ul { padding-left: 20px; margin: 10px 0; }
+li { margin: 6px 0; }
+code {
+  background: var(--surface-alt);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 0.9em;
+  color: #cbd5e1;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.14);
+  color: var(--accent);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+}
+.badge-pro {
+  background: rgba(129, 140, 248, 0.16);
+  color: #c7d2fe;
+  border-color: rgba(129, 140, 248, 0.4);
+}
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.88rem;
+}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="borealAurora" x1="8" y1="10" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="url(#borealBg)"/>
+  <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="20" cy="12" r="2.2" fill="#E2E8F0"/>
+</svg><span>Boreal</span></a>
+      <nav>
+        <a class="active" href="./">Overview</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./eula/">EULA</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Manage and deploy to Coolify directly from JetBrains IDEs</h1>
+      <p class="subtitle">
+        Boreal (<code>dev.joaoqueiroz.boreal</code>) is a Freemium multi-IDE client for JetBrains IDEs (<code>2024.2+</code>),
+        powered by <code>coolify4j-sdk</code>.
+      </p>
+
+      <div class="grid">
+        <section class="card">
+          <span class="badge">Free Plan</span>
+          <h2>Core Workspace &amp; Deploys</h2>
+          <ul>
+            <li>1 Coolify instance with tokens stored exclusively in IDE PasswordSafe</li>
+            <li>Browse Projects, Environments, Applications, Databases, Services, Servers, and Active Deployments</li>
+            <li>Trigger <code>Deploy</code>, <code>Force Rebuild</code>, <code>Start</code>, <code>Restart</code>, <code>Stop</code>, and cancel deployments</li>
+            <li>Deployment logs with ANSI cleanup, search, timestamps, and Open in Editor (<code>*.log</code>)</li>
+            <li>Create Projects, Environments, Applications, Databases (8 engines), Services, and safely delete resources</li>
+            <li>Read-only Env Vars, Previews, Tags, Storages, Database Backups, Team Info, and 6 UI languages</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <span class="badge badge-pro">Pro Plan</span>
+          <h2>Multi-Instance &amp; Power Workflows</h2>
+          <ul>
+            <li>Unlimited Coolify instances with quick instance switching</li>
+            <li>Full Env Vars CRUD for Applications and Services</li>
+            <li>Native IDE Diff &amp; selective batch Sync against local <code>.env</code> files</li>
+            <li>Embedded Runtime Logs viewer for Applications and Databases with optional <strong>Live Tail (3s)</strong></li>
+            <li>Pre-deploy Deployment Guardrails (production confirmation, uncommitted Git changes, branch mismatch)</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="card">
+        <h2>Support &amp; Legal Resources</h2>
+        <ul>
+          <li><a href="./privacy/">Privacy Policy</a></li>
+          <li><a href="./eula/">End User License Agreement (EULA)</a></li>
+          <li><a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Public Bug Tracker &amp; Feature Requests</a></li>
+          <li>Direct Support Email: <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
+      <p>Disclaimer: Boreal is an independent, proprietary product and is not affiliated with, endorsed by, or sponsored by Coolify or coolLabs.</p>
+    </footer>
+  </div>
+</body>
+</html>
