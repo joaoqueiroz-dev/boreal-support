@@ -54,32 +54,83 @@
       <a class="btn-secondary" href="./eula/">EULA</a>
     </div>
 
-    <div class="grid">
-      <section class="card">
-        <span class="tier-label">Free Plan</span>
-        <h2>Core Workspace &amp; Deploys</h2>
-        <ul>
-          <li>1 Coolify instance with tokens stored exclusively in IDE PasswordSafe</li>
-          <li>Browse Projects, Environments, Applications, Databases, Services, Servers, and Active Deployments</li>
-          <li>Trigger <code>Deploy</code>, <code>Force Rebuild</code>, <code>Start</code>, <code>Restart</code>, <code>Stop</code>, and cancel deployments</li>
-          <li>Deployment logs with ANSI cleanup, search, timestamps, and Open in Editor (<code>*.log</code>)</li>
-          <li>Create Projects, Environments, Applications, Databases (8 engines), Services, and safely delete resources</li>
-          <li>Read-only Env Vars, Previews, Tags, Storages, Database Backups, Team Info, and 6 UI languages</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <span class="tier-label pro">Pro Plan (PBOREAL)</span>
-        <h2>Multi-Instance &amp; Power Workflows</h2>
-        <ul>
-          <li>Unlimited Coolify instances with quick instance switching</li>
-          <li>Full Env Vars CRUD for Applications and Services</li>
-          <li>Native IDE Diff &amp; selective batch Sync against local <code>.env</code> files</li>
-          <li>Embedded Runtime Logs viewer for Applications and Databases with optional Live Tail (3s)</li>
-          <li>Pre-deploy Deployment Guardrails (production confirmation, uncommitted Git changes, branch mismatch)</li>
-        </ul>
-      </section>
-    </div>
+    <section class="card">
+      <h2>Free vs Pro</h2>
+      <p>Core Coolify browsing, deployments, resource creation, backups, and deployment logs are included in Free. Pro (<code>PBOREAL</code>) unlocks multi-instance and power workflow tools.</p>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Free</th>
+              <th class="col-pro">Pro</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Coolify instances</td>
+              <td class="col-tier yes">1 instance</td>
+              <td class="col-tier pro-val">Unlimited</td>
+            </tr>
+            <tr>
+              <td>Secure API token storage (<code>PasswordSafe</code>) &amp; connection test</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Resource browser (Projects, Environments, Apps, Databases, Services, Servers, Active Deployments)</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Direct IDE deployments (Deploy, Force Rebuild, Start/Restart/Stop, Cancel, Status Bar)</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Deployment Logs (ANSI cleanup, search, timestamps, Open in Editor <code>*.log</code>)</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Resource creation (Apps, 8 Database engines, Services) &amp; safe deletion</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Previews, Tags (batch deploy), Storages, Database Backups &amp; Team Info</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Multi-language UI (English, PT-BR, ES, ZH-CN, DE, FR)</td>
+              <td class="col-tier yes">Included</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Env Vars (Applications &amp; Services)</td>
+              <td class="col-tier yes">Read-only (masked)</td>
+              <td class="col-tier pro-val">Full CRUD</td>
+            </tr>
+            <tr>
+              <td>Local <code>.env</code> Diff Viewer &amp; selective batch Sync</td>
+              <td class="col-tier no">-</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Embedded Runtime Logs (Apps &amp; Databases) with Live Tail (3s)</td>
+              <td class="col-tier no">-</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+            <tr>
+              <td>Deployment Guardrails (production confirmation, uncommitted Git changes, branch mismatch)</td>
+              <td class="col-tier no">-</td>
+              <td class="col-tier pro-val">Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
     <section class="card section">
       <h2>Support &amp; Legal Resources</h2>
