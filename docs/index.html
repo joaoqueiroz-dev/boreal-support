@@ -54,78 +54,127 @@
       <a class="btn-secondary" href="./eula/">EULA</a>
     </div>
 
-    <section class="card">
-      <h2>Free vs Pro</h2>
-      <p>Core Coolify browsing, deployments, resource creation, backups, and deployment logs are included in Free. Pro (<code>PBOREAL</code>) unlocks multi-instance and power workflow tools.</p>
+    <section class="card compare-card">
+      <div class="compare-header">
+        <h2>Free vs Pro</h2>
+        <p>Core Coolify browsing, deployments, resource creation, backups, and deployment logs are included in Free. Pro (<code>PBOREAL</code>) unlocks multi-instance and power workflow tools.</p>
+      </div>
       <div class="table-wrap">
         <table class="compare">
           <thead>
             <tr>
               <th>Feature</th>
-              <th>Free</th>
-              <th class="col-pro">Pro</th>
+              <th class="col-tier">Free</th>
+              <th class="col-tier col-pro">Pro</th>
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td>Coolify instances</td>
-              <td class="col-tier yes">1 instance</td>
-              <td class="col-tier pro-val">Unlimited</td>
+            <tr class="group-row">
+              <td colspan="3">Workspace &amp; Instances</td>
             </tr>
-            <tr>
-              <td>Secure API token storage (<code>PasswordSafe</code>) &amp; connection test</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Coolify instances</span>
+                <span class="feat-desc">Quickly switch between configured dev, staging, and production servers</span>
+              </td>
+              <td class="col-tier"><span class="val-muted">1</span></td>
+              <td class="col-tier col-pro"><span class="val-upgrade">Unlimited</span></td>
             </tr>
-            <tr>
-              <td>Resource browser (Projects, Environments, Apps, Databases, Services, Servers, Active Deployments)</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Secure credentials</span>
+                <span class="feat-desc">API tokens stored in IDE <code>PasswordSafe</code> with async connection testing</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Direct IDE deployments (Deploy, Force Rebuild, Start/Restart/Stop, Cancel, Status Bar)</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Resource browser</span>
+                <span class="feat-desc">Projects, Environments, Applications, Databases, Services, Servers &amp; Active Deployments</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Deployment Logs (ANSI cleanup, search, timestamps, Open in Editor <code>*.log</code>)</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Multi-language UI</span>
+                <span class="feat-desc">English, Português (BR), Español, 简体中文, Deutsch, and Français</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Resource creation (Apps, 8 Database engines, Services) &amp; safe deletion</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+
+            <tr class="group-row">
+              <td colspan="3">Deployments &amp; Management</td>
             </tr>
-            <tr>
-              <td>Previews, Tags (batch deploy), Storages, Database Backups &amp; Team Info</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Direct IDE deployments</span>
+                <span class="feat-desc">Deploy, Force Rebuild, Start, Restart, Stop, Cancel &amp; status bar quick-deploy widget</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Multi-language UI (English, PT-BR, ES, ZH-CN, DE, FR)</td>
-              <td class="col-tier yes">Included</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Deployment logs</span>
+                <span class="feat-desc">ANSI cleanup, search filtering, timestamps, and Open in Editor (<code>*.log</code>)</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Env Vars (Applications &amp; Services)</td>
-              <td class="col-tier yes">Read-only (masked)</td>
-              <td class="col-tier pro-val">Full CRUD</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Resource creation &amp; safe deletion</span>
+                <span class="feat-desc">Projects, Environments, Apps, 8 Database engines &amp; Services with typed confirmation</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Local <code>.env</code> Diff Viewer &amp; selective batch Sync</td>
-              <td class="col-tier no">-</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Previews, Tags, Storages, Backups &amp; Team Info</span>
+                <span class="feat-desc">Batch tag deploys, storage mounts, database backup schedules &amp; team metadata</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Embedded Runtime Logs (Apps &amp; Databases) with Live Tail (3s)</td>
-              <td class="col-tier no">-</td>
-              <td class="col-tier pro-val">Included</td>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Deployment Guardrails</span>
+                <span class="feat-desc">Pre-deploy warnings for production targets, uncommitted Git changes &amp; branch mismatches</span>
+              </td>
+              <td class="col-tier"><span class="val-dash" aria-label="Not included">&mdash;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
-            <tr>
-              <td>Deployment Guardrails (production confirmation, uncommitted Git changes, branch mismatch)</td>
-              <td class="col-tier no">-</td>
-              <td class="col-tier pro-val">Included</td>
+
+            <tr class="group-row">
+              <td colspan="3">Environment Variables &amp; Runtime Logs</td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Environment variables</span>
+                <span class="feat-desc">Inspect masked variables or create, edit, and delete variables on Applications &amp; Services</span>
+              </td>
+              <td class="col-tier"><span class="val-muted">Read-only</span></td>
+              <td class="col-tier col-pro"><span class="val-upgrade">Full CRUD</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Local <code>.env</code> Diff &amp; Sync</span>
+                <span class="feat-desc">Compare remote Coolify variables against local <code>.env</code> files in the IDE Diff Viewer and sync</span>
+              </td>
+              <td class="col-tier"><span class="val-dash" aria-label="Not included">&mdash;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Embedded Runtime Logs &amp; Live Tail</span>
+                <span class="feat-desc">Inspect live container logs inside the sidebar for Applications &amp; Databases (3s auto-refresh)</span>
+              </td>
+              <td class="col-tier"><span class="val-dash" aria-label="Not included">&mdash;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
           </tbody>
         </table>

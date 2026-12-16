@@ -4,13 +4,17 @@
   --footer: #0a0a0e;
   --surface: #101015;
   --surface-muted: #16161d;
+  --surface-group: #14141b;
   --text: #ededf3;
   --body: #b4b4bf;
   --secondary: #9b9ba8;
   --tertiary: #8a8a97;
+  --muted-dash: #52525e;
   --accent: #a78bfa;
+  --accent-soft: #c4b2ff;
   --accent-hover: #b9a3ff;
   --accent-contrast: #0a0612;
+  --success: #48c78e;
   --border: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.16);
   --font-display: 'Space Grotesk', 'Manrope', system-ui, -apple-system, sans-serif;
@@ -218,6 +222,25 @@ h2 {
   margin-top: 0;
 }
 
+.compare-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.compare-header {
+  padding: 24px 24px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.compare-header h2 {
+  margin: 0 0 6px;
+}
+
+.compare-header p {
+  font-size: 14.5px;
+  color: var(--secondary);
+}
+
 p {
   color: var(--body);
   margin: 0 0 14px;
@@ -254,7 +277,6 @@ li {
 /* Comparison Table */
 .table-wrap {
   overflow-x: auto;
-  margin-top: 16px;
 }
 
 table.compare {
@@ -263,51 +285,105 @@ table.compare {
   font-size: 14.5px;
 }
 
-table.compare th,
-table.compare td {
+table.compare thead th {
   text-align: left;
-  padding: 13px 14px;
-  border-bottom: 1px solid var(--border);
-  vertical-align: top;
-}
-
-table.compare th {
+  padding: 14px 24px;
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 600;
   color: var(--secondary);
+  background: var(--surface);
   border-bottom: 1px solid var(--border-strong);
 }
 
-table.compare th.col-pro {
-  color: var(--accent);
+table.compare thead th.col-tier {
+  text-align: center;
+  width: 130px;
 }
 
-table.compare td:first-child {
-  color: var(--text);
-  font-weight: 500;
+table.compare thead th.col-pro {
+  color: var(--accent-soft);
+  background: rgba(167, 139, 250, 0.045);
 }
 
-table.compare td.col-tier {
-  white-space: nowrap;
-  width: 170px;
+table.compare tbody tr.group-row td {
+  background: var(--surface-group);
+  color: var(--secondary);
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 10px 24px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
-table.compare tr:last-child td {
+table.compare tbody tr.feat-row td {
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+table.compare tbody tr.feat-row:hover td {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+table.compare tbody tr.feat-row:last-child td {
   border-bottom: none;
 }
 
-table.compare .yes {
+table.compare tbody td.col-tier {
+  text-align: center;
+  width: 130px;
+  white-space: nowrap;
+}
+
+table.compare tbody td.col-pro {
+  background: rgba(167, 139, 250, 0.045);
+}
+
+table.compare tbody tr.feat-row:hover td.col-pro {
+  background: rgba(167, 139, 250, 0.075);
+}
+
+.feat-title {
+  display: block;
   color: var(--text);
-}
-
-table.compare .pro-val {
-  color: var(--accent);
   font-weight: 600;
+  font-size: 14.5px;
+  line-height: 1.35;
 }
 
-table.compare .no {
+.feat-desc {
+  display: block;
   color: var(--tertiary);
+  font-size: 13px;
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+.val-check {
+  color: var(--success);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.val-dash {
+  color: var(--muted-dash);
+  font-size: 15px;
+}
+
+.val-muted {
+  color: var(--secondary);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.val-upgrade {
+  color: var(--accent-soft);
+  font-size: 13.5px;
+  font-weight: 600;
 }
 
 code {
@@ -315,7 +391,7 @@ code {
   font-size: 0.88em;
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  padding: 2px 6px;
+  padding: 1px 5px;
   border-radius: 5px;
   color: var(--text);
 }
@@ -353,4 +429,19 @@ code {
   color: var(--tertiary);
   font-size: 13px;
   margin: 4px 0;
+}
+
+@media (max-width: 640px) {
+  .compare-header,
+  table.compare thead th,
+  table.compare tbody tr.group-row td,
+  table.compare tbody tr.feat-row td {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  table.compare thead th.col-tier,
+  table.compare tbody td.col-tier {
+    width: 92px;
+  }
 }
