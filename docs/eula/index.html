@@ -6,14 +6,14 @@
   <title>End User License Agreement (EULA) — Boreal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
-<body id="top">
-  <header class="lp-header">
-    <div class="lp-pill">
-      <a class="lp-brand" href="../">
-        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 40 40" fill="none" aria-hidden="true">
   <defs>
     <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#101015"/>
@@ -25,54 +25,36 @@
       <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="36" height="36" rx="9" fill="url(#borealBg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="url(#borealBg)"/>
   <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
   <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
   <circle cx="20" cy="12" r="2.2" fill="#ededf3"/>
 </svg>
         <span>Boreal</span>
-        <span class="lp-brand-sub">by joaoqueiroz<span class="dot">.dev</span></span>
+        <span class="brand-by">joaoqueiroz.dev</span>
       </a>
-      <nav class="lp-nav" aria-label="Primary navigation">
-        <a class="lp-navlink" href="../">Overview</a>
-        <a class="lp-navlink" href="../privacy/">Privacy Policy</a>
-        <a class="lp-navlink is-active" href="./">EULA</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="../">Overview</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a class="is-active" href="./">EULA</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issues</a>
       </nav>
-      <a class="lp-pill-cta" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker &nearr;</a>
     </div>
   </header>
 
-  <main class="lp-main">
-    <section class="lp-doc-hero">
-      <div class="lp-status-pill">
-        <span class="lp-dot" aria-hidden="true"></span>
-        <span>effective december 15, 2026 &middot; product code pboreal</span>
-      </div>
-      <h1 class="lp-h1">End User <span class="lp-grad">License Agreement</span></h1>
-      <p class="lp-lead">
-        Terms governing installation and use of Boreal (<code>dev.joaoqueiroz.boreal</code>) across Free, Trial, and Pro tiers.
-      </p>
-      <div class="lp-toc">
-        <a href="#scope">01. Scope</a>
-        <a href="#grant">02. Freemium Grant</a>
-        <a href="#restrictions">03. Restrictions</a>
-        <a href="#third-party">04. Third-Party</a>
-        <a href="#responsibility">05. Responsibilities</a>
-        <a href="#warranties">06. Warranties</a>
-        <a href="#liability">07. Liability</a>
-        <a href="#law">08. Governing Law</a>
-      </div>
-    </section>
+  <main class="container">
+    <h1>End User License Agreement (EULA)</h1>
+    <p class="doc-meta">Effective date: December 15, 2026 · Product Code: <code>PBOREAL</code></p>
 
-    <article class="lp-glass lp-doc-card">
-      <h2 id="scope"><span class="sec-num">01</span> Agreement Scope</h2>
+    <article class="card">
+      <h2>1. Agreement Scope</h2>
       <p>
         This End User License Agreement ("Agreement") is a legal agreement between you (an individual or legal entity, "User")
         and <strong>Joao Victor Pessoa Queiroz</strong> (<code>joaoqueiroz.dev</code>, "Licensor") governing your installation and use of
         the <strong>Boreal</strong> software plugin (<code>dev.joaoqueiroz.boreal</code>) for JetBrains IDEs ("Software").
       </p>
 
-      <h2 id="grant"><span class="sec-num">02</span> Freemium License Grant</h2>
+      <h2>2. Freemium License Grant</h2>
       <ul>
         <li><strong>Free Tier:</strong> Licensor grants User a revocable, non-exclusive, non-transferable license to install and use Boreal's
           Free features (including single-instance management, resource browsing, direct deployments, deployment logs, resource creation/deletion,
@@ -82,7 +64,7 @@
           issued via JetBrains Marketplace. Commercial billing, seat allocation, renewals, and refunds are governed by the applicable JetBrains Marketplace Terms.</li>
       </ul>
 
-      <h2 id="restrictions"><span class="sec-num">03</span> Proprietary Rights &amp; Restrictions</h2>
+      <h2>3. Proprietary Rights &amp; Restrictions</h2>
       <p>
         The Software is proprietary, closed-source, and licensed, not sold. All copyright, trade secret, and intellectual property rights remain
         with Licensor. Except where expressly permitted by applicable mandatory law, User shall not:
@@ -93,27 +75,27 @@
         <li>Bypass, disable, forge, or tamper with JetBrains Marketplace license verification or feature-gating mechanisms.</li>
       </ul>
 
-      <h2 id="third-party"><span class="sec-num">04</span> Third-Party Components &amp; Trademarks</h2>
+      <h2>4. Third-Party Components &amp; Trademarks</h2>
       <p>
         Boreal is an independent, unofficial product and is <strong>not affiliated with, endorsed by, or sponsored by Coolify or coolLabs</strong>.
         The Software integrates the open-source <a href="https://github.com/joaoqueiroz-dev/coolify4j">coolify4j-sdk</a> library and JetBrains
         Platform SDKs, each governed by its respective open-source license.
       </p>
 
-      <h2 id="responsibility"><span class="sec-num">05</span> User Responsibilities</h2>
+      <h2>5. User Responsibilities</h2>
       <p>
         User is solely responsible for securing Coolify API tokens, verifying target Coolify environments and servers, reviewing environment
         variable changes, and confirming potentially destructive operations (such as deployments, restarts, stops, or resource/volume/backup deletions).
       </p>
 
-      <h2 id="warranties"><span class="sec-num">06</span> Disclaimer of Warranties</h2>
+      <h2>6. Disclaimer of Warranties</h2>
       <p>
         TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong>,
         WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
         PARTICULAR PURPOSE, AVAILABILITY, OR NON-INFRINGEMENT.
       </p>
 
-      <h2 id="liability"><span class="sec-num">07</span> Limitation of Liability</h2>
+      <h2>7. Limitation of Liability</h2>
       <p>
         TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
         CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, DEPLOYMENT DOWNTIME, REVENUE, OR PROFITS ARISING OUT OF OR RELATED TO USE
@@ -121,57 +103,31 @@
         DURING THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
       </p>
 
-      <h2 id="law"><span class="sec-num">08</span> Termination &amp; Governing Law</h2>
+      <h2>8. Termination &amp; Governing Law</h2>
       <p>
         This Agreement remains effective until terminated. Licensor may terminate User's license upon breach of its terms, upon which User
         must cease using and uninstall the Software. This Agreement is governed by the laws of the Federative Republic of Brazil, without
         prejudice to mandatory consumer protection laws applicable in User's jurisdiction (including EU Directive 2019/2161 where applicable).
       </p>
 
-      <h2 id="contact"><span class="sec-num">09</span> Contact</h2>
+      <h2>9. Contact</h2>
       <p>
         Licensing and legal inquiries may be directed to <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>.
       </p>
     </article>
   </main>
 
-  <footer class="lp-footer">
-    <div class="lp-footer-inner">
-      <div class="lp-footer-top">
-        <a class="lp-brand" href="../">
-          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-  <defs>
-    <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#101015"/>
-      <stop offset="100%" stop-color="#1b1b23"/>
-    </linearGradient>
-    <linearGradient id="borealAurora" x1="8" y1="10" x2="32" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="55%" stop-color="#c4b2ff"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="36" height="36" rx="9" fill="url(#borealBg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
-  <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
-  <circle cx="20" cy="12" r="2.2" fill="#ededf3"/>
-</svg>
-          <span>Boreal</span>
-          <span class="lp-brand-sub">joaoqueiroz<span class="dot">.dev</span></span>
-        </a>
-        <a class="lp-pill-cta" href="#top">Back to top &uarr;</a>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
+        <a href="https://joaoqueiroz.dev">joaoqueiroz.dev</a>
+        <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>
       </div>
-      <div class="lp-footer-links">
-        <a class="jq-link" href="../">Overview</a>
-        <a class="jq-link" href="../privacy/">Privacy Policy</a>
-        <a class="jq-link" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
-        <a class="jq-link" href="https://joaoqueiroz.dev">joaoqueiroz.dev</a>
-        <a class="jq-link" href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>
-      </div>
-      <div class="lp-footer-meta">
-        <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
-        <p>Boreal is an independent product and is not affiliated with Coolify or coolLabs.</p>
-      </div>
+      <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
+      <p>Boreal is an independent product and is not affiliated with Coolify or coolLabs.</p>
     </div>
   </footer>
 </body>

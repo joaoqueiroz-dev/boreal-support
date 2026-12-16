@@ -6,14 +6,14 @@
   <title>Boreal — JetBrains IDE Plugin for Coolify</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body id="top">
-  <header class="lp-header">
-    <div class="lp-pill">
-      <a class="lp-brand" href="./">
-        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 40 40" fill="none" aria-hidden="true">
   <defs>
     <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#101015"/>
@@ -25,204 +25,85 @@
       <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="36" height="36" rx="9" fill="url(#borealBg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="url(#borealBg)"/>
   <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
   <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
   <circle cx="20" cy="12" r="2.2" fill="#ededf3"/>
 </svg>
         <span>Boreal</span>
-        <span class="lp-brand-sub">by joaoqueiroz<span class="dot">.dev</span></span>
+        <span class="brand-by">joaoqueiroz.dev</span>
       </a>
-      <nav class="lp-nav" aria-label="Primary navigation">
-        <a class="lp-navlink is-active" href="./">Overview</a>
-        <a class="lp-navlink" href="./privacy/">Privacy Policy</a>
-        <a class="lp-navlink" href="./eula/">EULA</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="is-active" href="./">Overview</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./eula/">EULA</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issues</a>
       </nav>
-      <a class="lp-pill-cta" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker &nearr;</a>
     </div>
   </header>
 
-  <main class="lp-main">
-    <section class="lp-hero">
-      <div class="lp-status-pill">
-        <span class="lp-dot" aria-hidden="true"></span>
-        <span>jetbrains 2024.2+ &middot; freemium &middot; pboreal</span>
-      </div>
-      <h1 class="lp-h1">Manage and deploy to <span class="lp-grad">Coolify inside your IDE</span></h1>
-      <p class="lp-lead">
-        Boreal (<code>dev.joaoqueiroz.boreal</code>) is a native multi-IDE JetBrains client for inspecting infrastructure,
-        tailing logs, comparing environment files, and shipping directly to Coolify, powered by <code>coolify4j-sdk</code>.
-      </p>
-      <div class="lp-actions">
-        <a class="lp-btn-primary" href="https://github.com/joaoqueiroz-dev/boreal-support/issues/new/choose">
-          <span>Report an Issue</span>
-          <span class="lp-btn-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="lp-btn-ghost" href="./privacy/">Privacy Policy</a>
-        <a class="lp-btn-ghost" href="./eula/">EULA</a>
-        <a class="lp-btn-ghost" href="https://joaoqueiroz.dev">joaoqueiroz.dev &nearr;</a>
-      </div>
+  <main class="container">
+    <h1>Manage and deploy to Coolify directly from JetBrains IDEs</h1>
+    <p class="subtitle">
+      Boreal (<code>dev.joaoqueiroz.boreal</code>) is a Freemium multi-IDE plugin for JetBrains IDEs (<code>2024.2+</code>),
+      powered by <code>coolify4j-sdk</code>.
+    </p>
+    <div class="actions">
+      <a class="btn-primary" href="https://github.com/joaoqueiroz-dev/boreal-support/issues/new/choose">Report an Issue</a>
+      <a class="btn-secondary" href="./privacy/">Privacy Policy</a>
+      <a class="btn-secondary" href="./eula/">EULA</a>
+    </div>
 
-      <div class="lp-ide-strip" aria-label="Plugin specifications">
-        <div class="lp-ide-bar">
-          <div class="lp-ide-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-          <span class="lp-ide-title">dev.joaoqueiroz.boreal</span>
-          <span class="lp-ide-badge">release · 1.0.0</span>
-        </div>
-        <div class="lp-ide-grid">
-          <div class="lp-ide-cell">
-            <div class="lp-ide-k">sdk_engine</div>
-            <div class="lp-ide-v">coolify4j-sdk</div>
-          </div>
-          <div class="lp-ide-cell">
-            <div class="lp-ide-k">credentials</div>
-            <div class="lp-ide-v">IDE PasswordSafe</div>
-          </div>
-          <div class="lp-ide-cell">
-            <div class="lp-ide-k">databases</div>
-            <div class="lp-ide-v">8 Native Engines</div>
-          </div>
-          <div class="lp-ide-cell">
-            <div class="lp-ide-k">localization</div>
-            <div class="lp-ide-v">6 UI Languages</div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <div class="grid">
+      <section class="card">
+        <span class="tier-label">Free Plan</span>
+        <h2>Core Workspace &amp; Deploys</h2>
+        <ul>
+          <li>1 Coolify instance with tokens stored exclusively in IDE PasswordSafe</li>
+          <li>Browse Projects, Environments, Applications, Databases, Services, Servers, and Active Deployments</li>
+          <li>Trigger <code>Deploy</code>, <code>Force Rebuild</code>, <code>Start</code>, <code>Restart</code>, <code>Stop</code>, and cancel deployments</li>
+          <li>Deployment logs with ANSI cleanup, search, timestamps, and Open in Editor (<code>*.log</code>)</li>
+          <li>Create Projects, Environments, Applications, Databases (8 engines), Services, and safely delete resources</li>
+          <li>Read-only Env Vars, Previews, Tags, Storages, Database Backups, Team Info, and 6 UI languages</li>
+        </ul>
+      </section>
 
-    <section class="lp-section">
-      <div class="lp-section-head">
-        <div>
-          <div class="lp-kicker">capabilities<span class="jq-u">_</span></div>
-          <h2 class="lp-h2">Free core, Pro power workflows</h2>
-        </div>
-        <div class="lp-counter">01 / 02</div>
-      </div>
+      <section class="card">
+        <span class="tier-label pro">Pro Plan (PBOREAL)</span>
+        <h2>Multi-Instance &amp; Power Workflows</h2>
+        <ul>
+          <li>Unlimited Coolify instances with quick instance switching</li>
+          <li>Full Env Vars CRUD for Applications and Services</li>
+          <li>Native IDE Diff &amp; selective batch Sync against local <code>.env</code> files</li>
+          <li>Embedded Runtime Logs viewer for Applications and Databases with optional Live Tail (3s)</li>
+          <li>Pre-deploy Deployment Guardrails (production confirmation, uncommitted Git changes, branch mismatch)</li>
+        </ul>
+      </section>
+    </div>
 
-      <div class="lp-grid-2">
-        <article class="lp-glass lp-spot">
-          <div class="lp-card-top">
-            <span class="lp-chip-tag">free tier</span>
-          </div>
-          <h3 class="lp-card-title">Core Workspace &amp; Deploys</h3>
-          <ul class="lp-list">
-            <li>1 Coolify instance with tokens stored exclusively in IDE PasswordSafe</li>
-            <li>Browse Projects, Environments, Applications, Databases, Services, Servers, and Active Deployments</li>
-            <li>Trigger <code>Deploy</code>, <code>Force Rebuild</code>, <code>Start</code>, <code>Restart</code>, <code>Stop</code>, and cancel deployments</li>
-            <li>Deployment logs with ANSI cleanup, search, timestamps, and Open in Editor (<code>*.log</code>)</li>
-            <li>Create Projects, Environments, Applications, Databases (8 engines), Services, and safely delete resources</li>
-            <li>Read-only Env Vars, Previews, Tags, Storages, Database Backups, Team Info, and 6 UI languages</li>
-          </ul>
-          <div class="lp-tags">
-            <span>single instance</span>
-            <span>direct deploy</span>
-            <span>backups</span>
-            <span>i18n</span>
-          </div>
-        </article>
-
-        <article class="lp-glass lp-spot">
-          <div class="lp-card-top">
-            <span class="lp-chip-tag pro">pro tier · pboreal</span>
-          </div>
-          <h3 class="lp-card-title">Multi-Instance &amp; Power Workflows</h3>
-          <ul class="lp-list">
-            <li>Unlimited Coolify instances with quick instance switching across dev, staging, and prod</li>
-            <li>Full Env Vars CRUD for Applications and Services</li>
-            <li>Native IDE Diff &amp; selective batch Sync against local <code>.env</code> files</li>
-            <li>Embedded Runtime Logs viewer for Applications and Databases with optional <strong>Live Tail (3s)</strong></li>
-            <li>Pre-deploy Deployment Guardrails (production confirmation, uncommitted Git changes, branch mismatch)</li>
-          </ul>
-          <div class="lp-tags">
-            <span>multi-instance</span>
-            <span>.env diff</span>
-            <span>live tail</span>
-            <span>guardrails</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="lp-section">
-      <div class="lp-section-head">
-        <div>
-          <div class="lp-kicker">legal &amp; support<span class="jq-u">_</span></div>
-          <h2 class="lp-h2">Documentation &amp; direct channels</h2>
-        </div>
-        <div class="lp-counter">02 / 02</div>
-      </div>
-
-      <div class="lp-support-list">
-        <a class="lp-support-item" href="./privacy/">
-          <span class="lp-support-label">01 · legal</span>
-          <span class="lp-support-title">Privacy Policy &rarr;</span>
-        </a>
-        <a class="lp-support-item" href="./eula/">
-          <span class="lp-support-label">02 · licensing</span>
-          <span class="lp-support-title">End User License Agreement &rarr;</span>
-        </a>
-        <a class="lp-support-item" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">
-          <span class="lp-support-label">03 · public tracker</span>
-          <span class="lp-support-title">Bugs &amp; Feature Requests &nearr;</span>
-        </a>
-        <a class="lp-support-item" href="mailto:contato@joaoqueiroz.dev">
-          <span class="lp-support-label">04 · email</span>
-          <span class="lp-support-title">contato@joaoqueiroz.dev</span>
-        </a>
-      </div>
+    <section class="card section">
+      <h2>Support &amp; Legal Resources</h2>
+      <ul class="link-list">
+        <li><a href="./privacy/">Privacy Policy</a></li>
+        <li><a href="./eula/">End User License Agreement (EULA)</a></li>
+        <li><a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Public Issue Tracker &amp; Feature Requests</a></li>
+        <li>Support Email: <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="lp-footer">
-    <div class="lp-footer-inner">
-      <div class="lp-footer-top">
-        <a class="lp-brand" href="./">
-          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-  <defs>
-    <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#101015"/>
-      <stop offset="100%" stop-color="#1b1b23"/>
-    </linearGradient>
-    <linearGradient id="borealAurora" x1="8" y1="10" x2="32" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="55%" stop-color="#c4b2ff"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="36" height="36" rx="9" fill="url(#borealBg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
-  <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
-  <circle cx="20" cy="12" r="2.2" fill="#ededf3"/>
-</svg>
-          <span>Boreal</span>
-          <span class="lp-brand-sub">joaoqueiroz<span class="dot">.dev</span></span>
-        </a>
-        <a class="lp-pill-cta" href="#top">Back to top &uarr;</a>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./eula/">EULA</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
+        <a href="https://joaoqueiroz.dev">joaoqueiroz.dev</a>
+        <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>
       </div>
-      <div class="lp-footer-links">
-        <a class="jq-link" href="./privacy/">Privacy Policy</a>
-        <a class="jq-link" href="./eula/">EULA</a>
-        <a class="jq-link" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
-        <a class="jq-link" href="https://joaoqueiroz.dev">joaoqueiroz.dev</a>
-        <a class="jq-link" href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>
-      </div>
-      <div class="lp-footer-meta">
-        <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
-        <p>Disclaimer: Boreal is an independent, proprietary product and is not affiliated with, endorsed by, or sponsored by Coolify or coolLabs.</p>
-      </div>
+      <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
+      <p>Disclaimer: Boreal is an independent, proprietary product and is not affiliated with, endorsed by, or sponsored by Coolify or coolLabs.</p>
     </div>
   </footer>
-<script>
-  (() => {
-    const cards = document.querySelectorAll('.lp-spot');
-    cards.forEach((card) => {
-      card.addEventListener('pointermove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-        card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-      });
-    });
-  })();
-</script>
 </body>
 </html>

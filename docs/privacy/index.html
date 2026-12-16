@@ -6,14 +6,14 @@
   <title>Privacy Policy — Boreal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
-<body id="top">
-  <header class="lp-header">
-    <div class="lp-pill">
-      <a class="lp-brand" href="../">
-        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 40 40" fill="none" aria-hidden="true">
   <defs>
     <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#101015"/>
@@ -25,67 +25,49 @@
       <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="36" height="36" rx="9" fill="url(#borealBg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="url(#borealBg)"/>
   <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
   <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
   <circle cx="20" cy="12" r="2.2" fill="#ededf3"/>
 </svg>
         <span>Boreal</span>
-        <span class="lp-brand-sub">by joaoqueiroz<span class="dot">.dev</span></span>
+        <span class="brand-by">joaoqueiroz.dev</span>
       </a>
-      <nav class="lp-nav" aria-label="Primary navigation">
-        <a class="lp-navlink" href="../">Overview</a>
-        <a class="lp-navlink is-active" href="./">Privacy Policy</a>
-        <a class="lp-navlink" href="../eula/">EULA</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="../">Overview</a>
+        <a class="is-active" href="./">Privacy Policy</a>
+        <a href="../eula/">EULA</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issues</a>
       </nav>
-      <a class="lp-pill-cta" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker &nearr;</a>
     </div>
   </header>
 
-  <main class="lp-main">
-    <section class="lp-doc-hero">
-      <div class="lp-status-pill">
-        <span class="lp-dot" aria-hidden="true"></span>
-        <span>effective december 15, 2026 &middot; dev.joaoqueiroz.boreal</span>
-      </div>
-      <h1 class="lp-h1">Privacy <span class="lp-grad">Policy</span></h1>
-      <p class="lp-lead">
-        How Boreal handles credentials, local IDE configuration, Coolify API communication, and JetBrains Marketplace licensing.
-      </p>
-      <div class="lp-toc">
-        <a href="#publisher">01. Publisher</a>
-        <a href="#telemetry">02. Telemetry</a>
-        <a href="#coolify-api">03. Coolify API</a>
-        <a href="#storage">04. Local Storage</a>
-        <a href="#files">05. .env &amp; Git</a>
-        <a href="#licensing">06. Marketplace</a>
-        <a href="#retention">07. Deletion</a>
-        <a href="#rights">08. Rights &amp; Contact</a>
-      </div>
-    </section>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <p class="doc-meta">Effective date: December 15, 2026 · Plugin ID: <code>dev.joaoqueiroz.boreal</code></p>
 
-    <article class="lp-glass lp-doc-card">
-      <h2 id="publisher"><span class="sec-num">01</span> Publisher</h2>
+    <article class="card">
+      <h2>1. Publisher</h2>
       <p>
         Boreal is published and maintained by <strong>Joao Victor Pessoa Queiroz</strong> (<code>joaoqueiroz.dev</code>, contact:
         <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>).
       </p>
 
-      <h2 id="telemetry"><span class="sec-num">02</span> Data Collection &amp; Telemetry</h2>
+      <h2>2. Data Collection &amp; Telemetry</h2>
       <p>
         Boreal operates strictly locally inside your JetBrains IDE. <strong>Boreal does not collect, transmit to developer servers,
         sell, or share</strong> usage telemetry, analytics, source code, environment variables, deployment logs, server hostnames,
         or API credentials with <code>joaoqueiroz.dev</code> or third-party analytics/advertising providers.
       </p>
 
-      <h2 id="coolify-api"><span class="sec-num">03</span> Direct Communication with Your Coolify Instances</h2>
+      <h2>3. Direct Communication with Your Coolify Instances</h2>
       <p>
         When you connect Coolify instances, all API requests are sent directly from your local IDE over HTTPS to the Coolify base URL(s)
         you configure. Data returned by your Coolify servers (such as project names, resource status, environment variables, backups, and logs)
         is processed strictly in memory and within your local IDE UI.
       </p>
 
-      <h2 id="storage"><span class="sec-num">04</span> Local Storage &amp; Credentials</h2>
+      <h2>4. Local Storage &amp; Credentials</h2>
       <ul>
         <li><strong>API Tokens:</strong> Coolify API tokens are stored exclusively in the JetBrains IDE native <strong>PasswordSafe</strong>
           (backed by your operating system keychain or IDE master password) and are never written to plain-text XML plugin settings or IDE logs.
@@ -94,7 +76,7 @@
           UI language choice, Deployment Guardrails toggles, and linked IDE project mappings) are stored in standard local JetBrains IDE configuration files.</li>
       </ul>
 
-      <h2 id="files"><span class="sec-num">05</span> Local Files &amp; Git Metadata</h2>
+      <h2>5. Local Files &amp; Git Metadata</h2>
       <ul>
         <li><strong><code>.env</code> Files:</strong> Local <code>.env</code> files or open editor buffers are read only when you explicitly run
           <code>Compare .env</code> or <code>Sync .env</code> in the Env Vars tab.</li>
@@ -102,7 +84,7 @@
           only when Pro Deployment Guardrails are enabled and a linked application is deployed.</li>
       </ul>
 
-      <h2 id="licensing"><span class="sec-num">06</span> JetBrains Marketplace Licensing &amp; Purchases</h2>
+      <h2>6. JetBrains Marketplace Licensing &amp; Purchases</h2>
       <p>
         Commercial Pro subscriptions and trial evaluations are distributed and processed by <strong>JetBrains s.r.o.</strong> via
         JetBrains Marketplace. Boreal checks license status locally through the IntelliJ Platform <code>LicensingFacade</code> and verifies signed
@@ -111,14 +93,14 @@
         <a href="https://www.jetbrains.com/legal/docs/privacy/privacy/">JetBrains Privacy Policy</a>.
       </p>
 
-      <h2 id="retention"><span class="sec-num">07</span> Data Retention &amp; Deletion</h2>
+      <h2>7. Data Retention &amp; Deletion</h2>
       <p>
         Because Boreal stores configuration and credentials solely on your machine, you retain full control over your data. You can delete
         any configured Coolify instance (and its PasswordSafe token) at any time via <strong>Tools | Boreal</strong> or remove all plugin data
         by uninstalling the plugin.
       </p>
 
-      <h2 id="rights"><span class="sec-num">08</span> Privacy Rights (LGPD / GDPR) &amp; Contact</h2>
+      <h2>8. Privacy Rights (LGPD / GDPR) &amp; Contact</h2>
       <p>
         If you have questions regarding this Privacy Policy or wish to exercise applicable privacy rights (including under Brazil's LGPD or
         the EU GDPR), please contact <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a> or open a public inquiry at
@@ -127,43 +109,17 @@
     </article>
   </main>
 
-  <footer class="lp-footer">
-    <div class="lp-footer-inner">
-      <div class="lp-footer-top">
-        <a class="lp-brand" href="../">
-          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-  <defs>
-    <linearGradient id="borealBg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#101015"/>
-      <stop offset="100%" stop-color="#1b1b23"/>
-    </linearGradient>
-    <linearGradient id="borealAurora" x1="8" y1="10" x2="32" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="55%" stop-color="#c4b2ff"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="36" height="36" rx="9" fill="url(#borealBg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
-  <path d="M9 25C12.5 16.5 16.5 12 20 12C23.5 12 27.5 16.5 31 25" stroke="url(#borealAurora)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M12 29C14.8 23.2 17.5 20.5 20 20.5C22.5 20.5 25.2 23.2 28 29" stroke="url(#borealAurora)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
-  <circle cx="20" cy="12" r="2.2" fill="#ededf3"/>
-</svg>
-          <span>Boreal</span>
-          <span class="lp-brand-sub">joaoqueiroz<span class="dot">.dev</span></span>
-        </a>
-        <a class="lp-pill-cta" href="#top">Back to top &uarr;</a>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="../eula/">EULA</a>
+        <a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
+        <a href="https://joaoqueiroz.dev">joaoqueiroz.dev</a>
+        <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>
       </div>
-      <div class="lp-footer-links">
-        <a class="jq-link" href="../">Overview</a>
-        <a class="jq-link" href="../eula/">EULA</a>
-        <a class="jq-link" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Issue Tracker</a>
-        <a class="jq-link" href="https://joaoqueiroz.dev">joaoqueiroz.dev</a>
-        <a class="jq-link" href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a>
-      </div>
-      <div class="lp-footer-meta">
-        <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
-        <p>Boreal is an independent product and is not affiliated with Coolify or coolLabs.</p>
-      </div>
+      <p>Copyright &copy; 2026 Joao Victor Pessoa Queiroz (joaoqueiroz.dev). All rights reserved.</p>
+      <p>Boreal is an independent product and is not affiliated with Coolify or coolLabs.</p>
     </div>
   </footer>
 </body>
