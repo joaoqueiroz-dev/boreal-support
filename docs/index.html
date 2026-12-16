@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -57,7 +57,7 @@
     <section class="card compare-card">
       <div class="compare-header">
         <h2>Free vs Pro</h2>
-        <p>Core Coolify browsing, deployments, resource creation, backups, and deployment logs are included in Free. Pro (<code>PBOREAL</code>) unlocks multi-instance and power workflow tools.</p>
+        <p>Core workflows are free forever. Pro (<code>PBOREAL</code>) unlocks multi-instance and advanced workflows.</p>
       </div>
       <div class="table-wrap">
         <table class="compare">
@@ -70,14 +70,14 @@
           </thead>
           <tbody>
             <tr class="group-row">
-              <td colspan="3">Workspace &amp; Instances</td>
+              <td colspan="3">Connections &amp; Workspace</td>
             </tr>
             <tr class="feat-row">
               <td>
                 <span class="feat-title">Coolify instances</span>
-                <span class="feat-desc">Quickly switch between configured dev, staging, and production servers</span>
+                <span class="feat-desc">Manage dev, staging, and production servers side by side</span>
               </td>
-              <td class="col-tier"><span class="val-muted">1</span></td>
+              <td class="col-tier"><span class="val-muted">1 instance</span></td>
               <td class="col-tier col-pro"><span class="val-upgrade">Unlimited</span></td>
             </tr>
             <tr class="feat-row">
@@ -91,7 +91,15 @@
             <tr class="feat-row">
               <td>
                 <span class="feat-title">Resource browser</span>
-                <span class="feat-desc">Projects, Environments, Applications, Databases, Services, Servers &amp; Active Deployments</span>
+                <span class="feat-desc">Tree view for Projects, Environments, Applications, Databases, Services &amp; Servers</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Active Deployments &amp; Team Info</span>
+                <span class="feat-desc">Live instance-wide deployment queue, team members &amp; build server settings</span>
               </td>
               <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
               <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
@@ -99,43 +107,27 @@
             <tr class="feat-row">
               <td>
                 <span class="feat-title">Multi-language UI</span>
-                <span class="feat-desc">English, Português (BR), Español, 简体中文, Deutsch, and Français</span>
+                <span class="feat-desc">English, Português (BR), Español, 简体中文, Deutsch &amp; Français</span>
               </td>
               <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
               <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
 
             <tr class="group-row">
-              <td colspan="3">Deployments &amp; Management</td>
+              <td colspan="3">Deployments &amp; Safety</td>
             </tr>
             <tr class="feat-row">
               <td>
                 <span class="feat-title">Direct IDE deployments</span>
-                <span class="feat-desc">Deploy, Force Rebuild, Start, Restart, Stop, Cancel &amp; status bar quick-deploy widget</span>
+                <span class="feat-desc">Deploy, Force Rebuild, Start, Restart, Stop &amp; cancel active deployments</span>
               </td>
               <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
               <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
             <tr class="feat-row">
               <td>
-                <span class="feat-title">Deployment logs</span>
-                <span class="feat-desc">ANSI cleanup, search filtering, timestamps, and Open in Editor (<code>*.log</code>)</span>
-              </td>
-              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
-              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
-            </tr>
-            <tr class="feat-row">
-              <td>
-                <span class="feat-title">Resource creation &amp; safe deletion</span>
-                <span class="feat-desc">Projects, Environments, Apps, 8 Database engines &amp; Services with typed confirmation</span>
-              </td>
-              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
-              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
-            </tr>
-            <tr class="feat-row">
-              <td>
-                <span class="feat-title">Previews, Tags, Storages, Backups &amp; Team Info</span>
-                <span class="feat-desc">Batch tag deploys, storage mounts, database backup schedules &amp; team metadata</span>
+                <span class="feat-title">Project linking &amp; Status Bar</span>
+                <span class="feat-desc">Link the open IDE project to a Coolify app with <code>Tools | Boreal</code> actions and status bar widget</span>
               </td>
               <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
               <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
@@ -150,12 +142,56 @@
             </tr>
 
             <tr class="group-row">
-              <td colspan="3">Environment Variables &amp; Runtime Logs</td>
+              <td colspan="3">Resource Management</td>
             </tr>
             <tr class="feat-row">
               <td>
-                <span class="feat-title">Environment variables</span>
-                <span class="feat-desc">Inspect masked variables or create, edit, and delete variables on Applications &amp; Services</span>
+                <span class="feat-title">Create Projects, Environments &amp; Apps</span>
+                <span class="feat-desc">Public Git, Deploy Key, Docker Image &amp; Dockerfile applications</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Create Databases &amp; Services</span>
+                <span class="feat-desc">8 standalone Database engines plus One-Click &amp; Docker Compose services</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Safe resource deletion</span>
+                <span class="feat-desc">Typed name confirmation with explicit configuration, volume &amp; backup cleanup flags</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Pull Request Previews &amp; Tags</span>
+                <span class="feat-desc">Create and manage PR previews and trigger batch deployments by tag</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Storages &amp; Database Backups</span>
+                <span class="feat-desc">Persistent volumes, file/directory mounts, backup schedules, manual runs &amp; archives</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+
+            <tr class="group-row">
+              <td colspan="3">Environment Variables &amp; Logs</td>
+            </tr>
+            <tr class="feat-row">
+              <td>
+                <span class="feat-title">Environment variables (<code>Env Vars</code>)</span>
+                <span class="feat-desc">Inspect masked values or create, edit &amp; delete variables on Applications and Services</span>
               </td>
               <td class="col-tier"><span class="val-muted">Read-only</span></td>
               <td class="col-tier col-pro"><span class="val-upgrade">Full CRUD</span></td>
@@ -163,15 +199,23 @@
             <tr class="feat-row">
               <td>
                 <span class="feat-title">Local <code>.env</code> Diff &amp; Sync</span>
-                <span class="feat-desc">Compare remote Coolify variables against local <code>.env</code> files in the IDE Diff Viewer and sync</span>
+                <span class="feat-desc">Compare Coolify variables against local <code>.env</code> files in the native IDE Diff Viewer and sync</span>
               </td>
               <td class="col-tier"><span class="val-dash" aria-label="Not included">&mdash;</span></td>
               <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
             </tr>
             <tr class="feat-row">
               <td>
+                <span class="feat-title">Deployment Logs</span>
+                <span class="feat-desc">ANSI cleanup, search, timestamps, hidden-entry toggle &amp; Open in Editor (<code>*.log</code>)</span>
+              </td>
+              <td class="col-tier"><span class="val-check" aria-label="Included">&#10003;</span></td>
+              <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="feat-row">
+              <td>
                 <span class="feat-title">Embedded Runtime Logs &amp; Live Tail</span>
-                <span class="feat-desc">Inspect live container logs inside the sidebar for Applications &amp; Databases (3s auto-refresh)</span>
+                <span class="feat-desc">Container logs for Applications &amp; Databases inside the IDE with 3s Live Tail auto-refresh</span>
               </td>
               <td class="col-tier"><span class="val-dash" aria-label="Not included">&mdash;</span></td>
               <td class="col-tier col-pro"><span class="val-check" aria-label="Included">&#10003;</span></td>
@@ -181,14 +225,26 @@
       </div>
     </section>
 
-    <section class="card section">
+    <section class="section">
       <h2>Support &amp; Legal Resources</h2>
-      <ul class="link-list">
-        <li><a href="./privacy/">Privacy Policy</a></li>
-        <li><a href="./eula/">End User License Agreement (EULA)</a></li>
-        <li><a href="https://github.com/joaoqueiroz-dev/boreal-support/issues">Public Issue Tracker &amp; Feature Requests</a></li>
-        <li>Support Email: <a href="mailto:contato@joaoqueiroz.dev">contato@joaoqueiroz.dev</a></li>
-      </ul>
+      <div class="support-grid">
+        <a class="support-link" href="./privacy/">
+          <span class="support-link-kind">Legal</span>
+          <span class="support-link-title">Privacy Policy</span>
+        </a>
+        <a class="support-link" href="./eula/">
+          <span class="support-link-kind">Licensing</span>
+          <span class="support-link-title">End User License Agreement</span>
+        </a>
+        <a class="support-link" href="https://github.com/joaoqueiroz-dev/boreal-support/issues">
+          <span class="support-link-kind">Tracker</span>
+          <span class="support-link-title">Bugs &amp; Feature Requests</span>
+        </a>
+        <a class="support-link" href="mailto:contato@joaoqueiroz.dev">
+          <span class="support-link-kind">Email</span>
+          <span class="support-link-title">contato@joaoqueiroz.dev</span>
+        </a>
+      </div>
     </section>
   </main>
 
