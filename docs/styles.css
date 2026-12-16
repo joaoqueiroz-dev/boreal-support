@@ -93,12 +93,6 @@ a:hover {
   text-decoration: none;
 }
 
-.brand-by {
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--tertiary);
-}
-
 .nav {
   display: flex;
   flex-wrap: wrap;
@@ -440,7 +434,7 @@ code {
 .site-footer {
   background: var(--footer);
   border-top: 1px solid var(--border);
-  padding: 28px 24px 36px;
+  padding: 32px 24px 40px;
 }
 
 .footer-inner {
@@ -448,6 +442,63 @@ code {
   margin: 0 auto;
   font-size: 13.5px;
   color: var(--tertiary);
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.jq-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.jq-footer-brand:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.jq-footer-brand .brand-tld {
+  color: var(--tertiary);
+}
+
+.jq-mark {
+  vertical-align: -0.22em;
+  flex: none;
+  margin-right: 0.42em;
+  display: inline-block;
+  overflow: visible;
+}
+
+.powered-by {
+  font-size: 13.5px;
+  color: var(--secondary);
+}
+
+.powered-by a {
+  color: var(--text);
+}
+
+.powered-by a:hover {
+  text-decoration: none;
+}
+
+.powered-by a:hover code {
+  border-color: var(--accent);
+  color: var(--accent-soft);
 }
 
 .footer-links {
