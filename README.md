@@ -1,6 +1,6 @@
 # Boreal Support & Documentation
 
-Official support hub, public issue tracker, and legal documentation for **Boreal** (`dev.joaoqueiroz.boreal`), an independent, unofficial multi-IDE JetBrains plugin for managing and deploying to [Coolify](https://coolify.io) instances directly from JetBrains IDEs (`2024.2+`), powered by [`coolify4j-sdk`](https://github.com/joaoqueiroz-dev/coolify4j).
+Official support hub, public issue tracker, and legal documentation for **Boreal** (`dev.joaoqueiroz.boreal`), an independent, unofficial multi-IDE JetBrains plugin for managing and deploying to [Coolify](https://coolify.io) instances directly from JetBrains IDEs (`2024.3+`), powered by [`coolify4j-sdk`](https://github.com/joaoqueiroz-dev/coolify4j).
 
 ## Quick Links
 
